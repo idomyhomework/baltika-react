@@ -1,0 +1,85 @@
+*{
+  font-family: 'Nunito', sans-serif;
+}
+
+
+.header-container{
+    padding: 8px 16px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-hamburger {
+    width: 20px;
+    height: 4px;
+    background-color: #FF0000;
+    border-radius: 45px;
+    position: relative;
+    cursor: pointer;
+}
+
+.header-hamburger::after,
+.header-hamburger::before{
+    content: "";
+    position: absolute;
+    left: 0;
+    width: 20px;
+    height: 4px;
+    background-color: #FF0000;
+    border-radius: 45px;
+}
+
+.header-hamburger::before{
+    top: -8px;
+}
+
+.header-hamburger::after{
+    top: 8px;
+}
+
+.header-whatsapp, .header-telegram {
+    margin: 0px 4px;
+    padding: 3px;
+}
+
+.header-socials {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-logo {
+    margin-top: 5px;
+    position: relative;
+}
+
+.header-logo p{
+    position: absolute;
+    margin: 0;
+    padding: 2px 12px;
+    top: 80%;
+    right: 0%;
+    color: #FFF;
+    background-color: #FF0000;
+    border-radius: 16px;
+    font-size: 12px;
+
+}
+
+.header-logo p::after{
+    position: absolute;
+    content: "";
+    width: 4px;
+    height: 4px;
+    color: #FFA900;
+    right: 100%;
+    background-color: #FFA900;
+    border-radius: 50%;
+    right: 5px;
+    top: 11px;
+    transform: translateY(-50%);
+    display: block;
+}

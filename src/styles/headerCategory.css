@@ -1,0 +1,12 @@
+.category-block{
+    display: flex;
+    overflow-x: auto;
+    gap: 8px;
+    padding: 10px;
+    scrollbar-width: none;
+    box-sizing: border-box;
+}
+
+.category-block::-webkit-scrollbar {
+  display: none;
+}

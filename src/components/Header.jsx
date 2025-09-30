@@ -1,7 +1,7 @@
 import '../styles/header.css'
 import { FaWhatsapp, FaTelegram } from "react-icons/fa";
 import Logo from '../assets/baltika-logo.jpg';
-
+import CategorySlider from './CategorySlider';
 
 
 function Header() {
@@ -37,6 +37,7 @@ function Header() {
             </div>
         </div>
      </div>
+     <CategorySlider></CategorySlider>
     </>
   )
 }
